@@ -119,3 +119,10 @@ article h1{font-size:32px}h2,article h2{font-size:24px}.shop h2{font-size:26px}
 .pick span{display:block;color:var(--muted);font-size:13px;margin-top:3px}
 .pick .buy{padding-top:8px}
 @media(max-width:640px){.list li{flex-direction:column;gap:12px}.list .th{width:100%;height:auto;aspect-ratio:16/7}.pick{align-items:flex-start}.pick img{width:72px;height:72px}.cover{border-radius:18px;aspect-ratio:1200/380}}
+
+/* плитки главной с фото */
+.tiles li.ph{background-size:cover;background-position:center;color:#fff;border:0}
+.tiles li.ph:before{display:none}
+.tiles li.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,15,0) 30%,rgba(22,19,15,.72) 100%)}
+.tiles li.ph a,.tiles li.ph p{position:relative;z-index:1;color:#fff;opacity:1}
+.tiles li.ph a:after{z-index:2}
