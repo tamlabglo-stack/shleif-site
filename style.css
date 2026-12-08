@@ -123,6 +123,7 @@ article h1{font-size:32px}h2,article h2{font-size:24px}.shop h2{font-size:26px}
 /* плитки главной с фото */
 .tiles li.ph{background-size:cover;background-position:center;color:#fff;border:0}
 .tiles li.ph:before{display:none}
-.tiles li.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,15,0) 30%,rgba(22,19,15,.72) 100%)}
+.tiles li.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,15,.25) 0%,rgba(22,19,15,.78) 100%)}
+.tiles li.ph a,.tiles li.ph p{text-shadow:0 1px 8px rgba(0,0,0,.55)}
 .tiles li.ph a,.tiles li.ph p{position:relative;z-index:1;color:#fff;opacity:1}
 .tiles li.ph a:after{z-index:2}
