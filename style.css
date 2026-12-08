@@ -118,4 +118,4 @@ article h1{font-size:32px}h2,article h2{font-size:24px}.shop h2{font-size:26px}
 .pick b{display:block;font:500 17px/1.25 var(--display);letter-spacing:-.02em}
 .pick span{display:block;color:var(--muted);font-size:13px;margin-top:3px}
 .pick .buy{padding-top:8px}
-@media(max-width:640px){.list li{flex-direction:column;gap:12px}.list .th{width:100%;height:auto;aspect-ratio:168/88}.pick{align-items:flex-start}.pick img{width:72px;height:72px}.cover{border-radius:18px}}
+@media(max-width:640px){.list li{flex-direction:column;gap:12px}.list .th{width:100%;height:auto;aspect-ratio:16/7}.pick{align-items:flex-start}.pick img{width:72px;height:72px}.cover{border-radius:18px;aspect-ratio:1200/380}}
